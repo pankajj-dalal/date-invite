@@ -1,0 +1,78 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Can we go on a date?</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+    #message {
+      font-size: 2em;
+      margin-bottom: 20px;
+      display: none;
+    }
+    #video-container {
+      display: none;
+      width: 320px;
+      height: 570px;
+    }
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 5px;
+      background-color: #405de6;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 10px rgba(64, 93, 230, 0.7);
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #253bbd;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="startBtn">Click me</button>
+
+  <div id="message">Can we go on a date like this?</div>
+
+  <div id="video-container">
+    <iframe 
+      src="https://www.instagram.com/reel/DGORbESS5gx/embed" 
+      width="320" 
+      height="570" 
+      frameborder="0" 
+      scrolling="no" 
+      allowtransparency="true">
+    </iframe>
+  </div>
+
+  <script>
+    const startBtn = document.getElementById('startBtn');
+    const message = document.getElementById('message');
+    const videoContainer = document.getElementById('video-container');
+
+    startBtn.addEventListener('click', () => {
+      startBtn.style.display = 'none';
+      message.style.display = 'block';
+      videoContainer.style.display = 'block';
+    });
+  </script>
+
+</body>
+</html>
